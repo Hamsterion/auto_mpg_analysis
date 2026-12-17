@@ -1,4 +1,4 @@
-# auto_mpg_analysis
+# Auto MPG Analysis
 
 ### Exploratory Data Analysis & Multiple Linear Regression
 
